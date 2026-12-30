@@ -9,7 +9,9 @@ Node 22 program for the make.fun bounty
 collapse duplicate lines keeping each line's last occurrence, output ordered
 by last occurrence, byte-exact.
 
-Run: `node main.ts` (reads `input.txt`, writes `output.txt`;
-`MAKEFUN_INPUT`/`MAKEFUN_OUTPUT` override paths).
+Run: `node main.ts` (make.fun program protocol: reads every
+`/input/<id>.in`, writes `/output/<id>.out`; local fallback reads
+`input.txt` / writes `output.txt`, overridable via
+`MAKEFUN_INPUT`/`MAKEFUN_OUTPUT`).
 
 MIT licensed.
